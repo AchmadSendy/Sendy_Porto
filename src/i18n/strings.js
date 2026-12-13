@@ -74,6 +74,8 @@ export const strings = {
       youtubeBtn: 'Tonton di YouTube',
       tiktokDesc: 'Tips singkat & konten teknologi bite-size.',
       tiktokBtn: 'Lihat di TikTok',
+      instagramDesc: 'Reel edukasi elektronika & teknologi singkat.',
+      instagramBtn: 'Lihat di Instagram',
     },
     clients: { title: 'Yang Pernah Bekerja Sama' },
     contact: {
@@ -166,6 +168,8 @@ export const strings = {
       youtubeBtn: 'Watch on YouTube',
       tiktokDesc: 'Quick tips & bite-size tech content.',
       tiktokBtn: 'View on TikTok',
+      instagramDesc: 'Short electronics & tech education reels.',
+      instagramBtn: 'View on Instagram',
     },
     clients: { title: 'Who I have worked with' },
     contact: {

@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { motion } from 'framer-motion'
-import { SiYoutube, SiTiktok } from 'react-icons/si'
+import { SiYoutube, SiTiktok, SiInstagram } from 'react-icons/si'
 import { profile } from '../data/content'
 import { useLang } from '../i18n/LanguageContext'
 
@@ -72,6 +72,30 @@ export default function ContentCreator() {
         </div>
       ),
     },
+    {
+      key: 'instagram',
+      Icon: SiInstagram,
+      name: '@sendyskot',
+      desc: ui.creator.instagramDesc,
+      btn: ui.creator.instagramBtn,
+      href: profile.instagram,
+      iconClass: 'text-pink-600 dark:text-pink-400',
+      iconBg: 'bg-pink-600/10 dark:bg-pink-400/10',
+      btnClass: 'bg-pink-600 text-white hover:bg-pink-600/90',
+      embed: (
+        <div className="flex w-full justify-center">
+          <iframe
+            className="rounded-xl bg-black"
+            src={`https://www.instagram.com/reel/${profile.instagramReelId}/embed`}
+            title="Instagram reel - SendySkot"
+            loading="lazy"
+            style={{ width: '100%', maxWidth: '325px', height: '560px', border: 0 }}
+            scrolling="no"
+            allowFullScreen
+          />
+        </div>
+      ),
+    },
   ]
 
   return (
@@ -100,7 +124,7 @@ export default function ContentCreator() {
           {ui.creator.subtitle}
         </motion.p>
 
-        <div className="mt-10 grid sm:grid-cols-2 gap-6 items-start">
+        <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
           {cards.map((c, i) => (
             <motion.div
               key={c.key}

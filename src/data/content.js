@@ -20,6 +20,8 @@ export const profile = {
   youtubeVideoId: '7C39iSKxTUk',
   tiktok: 'https://www.tiktok.com/@sendyskot.my',
   tiktokVideoId: '7425412372803751173',
+  instagram: 'https://www.instagram.com/sendyskot/',
+  instagramReelId: 'DgFZYO6xEer',
   blog: 'https://www.sendyskot.my.id/',
   cvId: '/cv/CV-Achmad-Sendy-2026.pdf',
   cvEn: '/cv/CV-Achmad-Sendy-2026-EN.pdf',
