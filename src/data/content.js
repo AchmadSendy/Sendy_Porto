@@ -160,6 +160,17 @@ export const projects = [
     ],
   },
   {
+    title: 'VESPAFLOYD — Vespa Gearbox Magnet Sensor Tester (Custom PCB)',
+    description: {
+      id: 'Alat uji berbasis custom PCB untuk mengecek sensor magnet pada gearbox roda Vespa (pickup untuk pembacaan putaran/kecepatan). Menggunakan Arduino Nano dan layar OLED untuk menampilkan hasil pembacaan secara langsung. PCB 2 layer dirancang sendiri di EasyEDA dan difabrikasi di JLCPCB.',
+      en: 'A custom-PCB test tool for checking the magnet sensor on a Vespa wheel gearbox (a pickup for rotation/speed reading). Uses an Arduino Nano and an OLED screen to show live readings. The 2-layer PCB was self-designed in EasyEDA and fabricated at JLCPCB.',
+    },
+    tech: ['EasyEDA', 'Arduino Nano', 'Custom PCB (2-layer)', 'OLED Display', 'JLCPCB'],
+    repo: '',
+    demo: '',
+    images: ['/images/projects/vespafloyd-1.jpg'],
+  },
+  {
     title: 'Weekn Store — Cashier & Store Management System',
     description: {
       id: 'Sistem kasir dan manajemen toko untuk jaringan Toko Roti Week N, sudah beroperasi. Mencakup transaksi kasir (tunai & QRIS), buka/tutup shift, refund dan retur, order stok dari pabrik, pesanan PO, piutang dagang, serta laporan retur dan sisa stok. Dirancang dari dokumen SRS bersama stakeholder dengan antarmuka tablet yang cepat dan mudah dipakai kasir.',
