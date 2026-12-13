@@ -142,6 +142,22 @@ export const education = {
 
 export const projects = [
   {
+    title: 'Anonimosaik — Participatory Art Installation Web App',
+    description: {
+      id: 'Web app instalasi seni partisipatif untuk pameran. Pengunjung menggosok kotak di tablet untuk menyingkap fragmen dari satu gambar besar (3.000 kotak), sementara proyektor menampilkan gambar kolektif yang makin utuh secara real-time. Dibangun dengan Node.js murni tanpa library, sinkronisasi real-time memakai Server-Sent Events, dan berjalan sepenuhnya offline di jaringan lokal.',
+      en: 'A participatory art-installation web app for an exhibition. Visitors scratch tiles on a tablet to reveal fragments of one large image (3,000 tiles), while a projector shows the collective artwork filling in real-time. Built with plain Node.js (no libraries), real-time sync via Server-Sent Events, and running fully offline on a local network.',
+    },
+    tech: ['Node.js', 'Server-Sent Events', 'HTML5 Canvas', 'JavaScript', 'Real-time'],
+    repo: '',
+    demo: '',
+    images: [
+      '/images/projects/anonimosaik-1.jpg',
+      '/images/projects/anonimosaik-2.jpg',
+      '/images/projects/anonimosaik-3.jpg',
+      '/images/projects/anonimosaik-4.jpg',
+    ],
+  },
+  {
     title: 'Weekn Store — Cashier & Store Management System',
     description: {
       id: 'Sistem kasir dan manajemen toko untuk jaringan Toko Roti Week N, sudah beroperasi. Mencakup transaksi kasir (tunai & QRIS), buka/tutup shift, refund dan retur, order stok dari pabrik, pesanan PO, piutang dagang, serta laporan retur dan sisa stok. Dirancang dari dokumen SRS bersama stakeholder dengan antarmuka tablet yang cepat dan mudah dipakai kasir.',
