@@ -144,6 +144,22 @@ export const education = {
 
 export const projects = [
   {
+    title: 'Website Padukuhan Kalakijo — Village Portal & Admin Panel',
+    description: {
+      id: 'Portal web resmi Padukuhan Kalakijo (domain .desa.id) sebagai sarana informasi dan pelayanan digital warga. Fitur publik: profil & potensi/UMKM, layanan mandiri (ajukan surat, cek status, pengaduan), agenda & berita, peta wilayah, direktori komunitas, serta transparansi kas dan dokumen publik. Dilengkapi panel admin (Panel Pengelola) ber-autentikasi untuk mengelola seluruh konten. Dibangun dalam program KKN Mandiri UNY.',
+      en: 'The official web portal for Padukuhan Kalakijo (a .desa.id domain), serving as a digital information and public-service hub for residents. Public features: village profile & local businesses (UMKM), self-service (document requests, status tracking, complaints), agenda & news, an area map, a community directory, plus budget transparency & public documents. Includes an authenticated admin panel (Panel Pengelola) to manage all content. Built during a UNY community-service (KKN) program.',
+    },
+    tech: ['Laravel', 'Blade', 'Tailwind CSS', 'MySQL', 'Authentication', 'Admin Dashboard'],
+    repo: '',
+    demo: 'https://kalakijo.guwosari.desa.id/',
+    images: [
+      '/images/projects/kalakijo-1.jpg',
+      '/images/projects/kalakijo-3.jpg',
+      '/images/projects/kalakijo-4.jpg',
+      '/images/projects/kalakijo-2.jpg',
+    ],
+  },
+  {
     title: 'Anonimosaik — Participatory Art Installation Web App',
     description: {
       id: 'Web app instalasi seni partisipatif untuk pameran. Pengunjung menggosok kotak di tablet untuk menyingkap fragmen dari satu gambar besar (3.000 kotak), sementara proyektor menampilkan gambar kolektif yang makin utuh secara real-time. Dibangun dengan Node.js murni tanpa library, sinkronisasi real-time memakai Server-Sent Events, dan berjalan sepenuhnya offline di jaringan lokal.',
